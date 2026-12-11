@@ -1,6 +1,6 @@
 # apify-actor-client-python
 
-A minimal, **dependency-free** Python script that runs an [Apify](https://apify.com) Actor and prints its results as JSON. Standard library only (Python 3.8+).
+A minimal, **dependency-free** Python script that runs an [Apify](https://apify.com?fpr=2vk49s) Actor and prints its results as JSON. Standard library only (Python 3.8+).
 
 ## Usage
 
@@ -41,3 +41,5 @@ The script works with **any** Apify Actor id, not only these.
 ## License
 
 MIT. Not affiliated with Apify.
+
+[Create a free Apify account](https://console.apify.com/sign-up?fpr=2vk49s) to run it (affiliate link: BrainSower may receive a commission from Apify, at no extra cost to you).
